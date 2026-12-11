@@ -1102,5 +1102,59 @@
   "name": "MiuRead",
   "removed": "2026-12-04",
   "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/TQZHR/grok2api",
+  "name": "grok2api",
+  "removed": "2026-12-11",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/TQZHR/deepseek2api",
+  "name": "deepseek2api",
+  "removed": "2026-12-11",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/snake-aabb-wtf/minimaxM3-web2api",
+  "name": "minimaxM3-web2api",
+  "removed": "2026-12-11",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/shichao-an/115wangpan",
+  "name": "115wangpan",
+  "removed": "2026-12-11",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/Sorapointa/Sorapointa",
+  "name": "Sorapointa",
+  "removed": "2026-12-11",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/LimitedStopSoftware/Creatures-2-Decompilation",
+  "name": "Creatures 2",
+  "removed": "2026-12-11",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/stwe/Benno4j",
+  "name": "Benno4j (Anno 1602)",
+  "removed": "2026-12-11",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/3dge7161/Jiggle-or-Physics",
+  "name": "Jiggle-or-Physics (Dead or Alive ++)",
+  "removed": "2026-12-11",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/darkace1998/Dreadnought-Revival-project",
+  "name": "Dreadnought-Revival-project",
+  "removed": "2026-12-11",
+  "reason": "not found on GitHub"
  }
 ]
